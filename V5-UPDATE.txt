@@ -1,0 +1,13 @@
+CHRISTMAS BIBLE QUIZ V5 — CLOUDFLARE UPDATE
+1. Export any existing scores before updating. Avoid deployment during a live match.
+2. Extract the ZIP. In your existing christmas-bible-quiz-cloudflare repository, upload the src and public folders, preserving the paths exactly. Replace test.mjs at the root if you want to run the updated test.
+   src/worker.js (replace)
+   src/bank.json (replace)
+   src/bank-v4.json (new, preserves old V4 rounds)
+   public/index.html (replace)
+   test.mjs (replace)
+3. Commit together so Cloudflare builds one complete update. Keep package.json, wrangler.jsonc, the Worker name, and ADMIN_PASSWORD secret unchanged. Check the Deployments tab.
+4. Refresh both the player and host pages. Export any previous scores, then reset the old game if necessary and open a new lobby for V5. Existing V4 rounds use their original question bank until reset; no migration or reset happens automatically.
+5. Test all five types on at least two phones. V5 keeps 7 easy, 8 medium, 5 hard questions, 15 seconds each, 380 total points.
+6. Fill-in answers ignore case and extra spaces and use explicit accepted spellings/numerals. Event-order questions require all three events in order. Sudden-death uses unused multiple-choice, character, or true/false questions only, for the 10-second timer.
+7. Node simulation: node test.mjs. Runtime tests do not replace a live Cloudflare test.
