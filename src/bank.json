@@ -1,15 +1,15 @@
 [
   {
     "id": 1,
-    "q": "God instructed ____ to build an ark.",
+    "q": "Complete the verse: The Lord is my ____.",
     "options": [
-      "Noah"
+      "shepherd"
     ],
-    "ref": "Genesis 6:13–22",
+    "ref": "Psalm 23:1",
     "difficulty": "Easy",
     "type": "blank",
     "aliases": [
-      "Noah"
+      "shepherd"
     ]
   },
   {
@@ -71,16 +71,15 @@
   },
   {
     "id": 7,
-    "q": "Isaac married ____.",
+    "q": "Complete the verse: For we live by faith, not by ____.",
     "options": [
-      "Rebekah"
+      "sight"
     ],
-    "ref": "Genesis 24:67",
+    "ref": "2 Corinthians 5:7",
     "difficulty": "Medium",
     "type": "blank",
     "aliases": [
-      "Rebekah",
-      "Rebecca"
+      "sight"
     ]
   },
   {
@@ -96,15 +95,15 @@
   },
   {
     "id": 9,
-    "q": "God gave Jacob the new name ____.",
+    "q": "Complete the verse: For it is by grace you have been saved, through ____.",
     "options": [
-      "Israel"
+      "faith"
     ],
-    "ref": "Genesis 32:28",
+    "ref": "Ephesians 2:8",
     "difficulty": "Medium",
     "type": "blank",
     "aliases": [
-      "Israel"
+      "faith"
     ]
   },
   {
@@ -135,15 +134,15 @@
   },
   {
     "id": 12,
-    "q": "Moses had a brother named ____.",
+    "q": "Complete the verse: Your word is a lamp for my ____.",
     "options": [
-      "Aaron"
+      "feet"
     ],
-    "ref": "Exodus 4:14",
+    "ref": "Psalm 119:105",
     "difficulty": "Medium",
     "type": "blank",
     "aliases": [
-      "Aaron"
+      "feet"
     ]
   },
   {
@@ -210,27 +209,27 @@
   },
   {
     "id": 18,
-    "q": "Who led Israel with Barak?",
+    "q": "Which judge had seventy sons and was the father of Abimelek?",
     "options": [
-      "Deborah",
-      "Miriam",
-      "Hannah",
-      "Naomi"
+      "Gideon",
+      "Jair",
+      "Ibzan",
+      "Tola"
     ],
-    "ref": "Judges 4:4–10",
+    "ref": "Judges 8:30–31; 9:1–6",
     "difficulty": "Hard",
     "type": "choice"
   },
   {
     "id": 19,
-    "q": "Who defeated Midian with 300 men?",
+    "q": "In Judges 7:25, which two Midianite leaders were killed at the rock and winepress?",
     "options": [
-      "Gideon",
-      "Samson",
-      "Jephthah",
-      "Saul"
+      "Oreb and Zeeb",
+      "Zebah and Zalmunna",
+      "Sisera and Barak",
+      "Og and Sihon"
     ],
-    "ref": "Judges 7:7",
+    "ref": "Judges 7:25",
     "difficulty": "Hard",
     "type": "choice"
   },
@@ -249,28 +248,28 @@
   },
   {
     "id": 21,
-    "q": "Ruth’s mother-in-law was ____.",
+    "q": "Complete the verse: The joy of the Lord is your ____.",
     "options": [
-      "Naomi"
+      "strength"
     ],
-    "ref": "Ruth 1:3–5",
+    "ref": "Nehemiah 8:10",
     "difficulty": "Medium",
     "type": "blank",
     "aliases": [
-      "Naomi"
+      "strength"
     ]
   },
   {
     "id": 22,
-    "q": "Ruth married ____.",
+    "q": "Complete the verse: I am the way and the truth and the ____.",
     "options": [
-      "Boaz"
+      "life"
     ],
-    "ref": "Ruth 4:13",
+    "ref": "John 14:6",
     "difficulty": "Medium",
     "type": "blank",
     "aliases": [
-      "Boaz"
+      "life"
     ]
   },
   {
@@ -312,29 +311,30 @@
   },
   {
     "id": 26,
-    "q": "David’s close friend, Saul’s son, was ____.",
+    "q": "Complete the verse: Be still, and know that I am ____.",
     "options": [
-      "Jonathan"
+      "God"
     ],
-    "ref": "1 Samuel 18:1",
+    "ref": "Psalm 46:10",
     "difficulty": "Medium",
     "type": "blank",
     "aliases": [
-      "Jonathan"
+      "God"
     ]
   },
   {
     "id": 27,
-    "q": "Who asked God for wisdom to govern Israel?",
+    "q": "According to Ephesians 2:8–9, how are we saved?",
     "options": [
-      "Solomon",
-      "David",
-      "Saul",
-      "Hezekiah"
+      "By God’s grace through faith",
+      "By earning enough good works",
+      "By wealth",
+      "By family background"
     ],
-    "ref": "1 Kings 3:9–12",
+    "ref": "Ephesians 2:8–9",
     "difficulty": "Medium",
-    "type": "choice"
+    "type": "choice",
+    "topic": "faith"
   },
   {
     "id": 28,
@@ -350,28 +350,28 @@
   },
   {
     "id": 29,
-    "q": "Which prophet challenged Baal's prophets on Mount Carmel?",
+    "q": "Who was the high priest when Josiah’s workers found the Book of the Law?",
     "options": [
-      "Elijah",
-      "Elisha",
-      "Isaiah",
-      "Jeremiah"
+      "Hilkiah",
+      "Abiathar",
+      "Eli",
+      "Zadok"
     ],
-    "ref": "1 Kings 18:19–39",
-    "difficulty": "Medium",
+    "ref": "2 Kings 22:8",
+    "difficulty": "Hard",
     "type": "choice"
   },
   {
     "id": 30,
-    "q": "Who succeeded Elijah as prophet?",
+    "q": "Which king of Judah was struck with leprosy after entering the temple to burn incense?",
     "options": [
-      "Elisha",
-      "Amos",
-      "Hosea",
-      "Nathan"
+      "Uzziah",
+      "Hezekiah",
+      "Josiah",
+      "Jehoshaphat"
     ],
-    "ref": "2 Kings 2:15",
-    "difficulty": "Medium",
+    "ref": "2 Chronicles 26:16–21",
+    "difficulty": "Hard",
     "type": "choice"
   },
   {
@@ -441,29 +441,31 @@
   },
   {
     "id": 36,
-    "q": "Which psalm describes the Lord as a shepherd?",
+    "q": "According to Romans 10:9, what are believers called to confess and believe?",
     "options": [
-      "Psalm 23",
-      "Psalm 1",
-      "Psalm 51",
-      "Psalm 100"
+      "Jesus is Lord and God raised him from the dead",
+      "Only that they are good people",
+      "That wealth is a sign of salvation",
+      "That they never make mistakes"
     ],
-    "ref": "Psalm 23:1",
+    "ref": "Romans 10:9",
     "difficulty": "Medium",
-    "type": "choice"
+    "type": "choice",
+    "topic": "faith"
   },
   {
     "id": 37,
-    "q": "According to Proverbs 1:7, what is the beginning of knowledge?",
+    "q": "According to Romans 5:8, how did God demonstrate his love for us?",
     "options": [
-      "Fear of the Lord",
-      "Great wealth",
-      "Long life",
-      "Many friends"
+      "Christ died for us while we were sinners",
+      "He promised that believers would never suffer",
+      "He gave everyone earthly riches",
+      "He required us to earn his love"
     ],
-    "ref": "Proverbs 1:7",
+    "ref": "Romans 5:8",
     "difficulty": "Medium",
-    "type": "choice"
+    "type": "choice",
+    "topic": "love"
   },
   {
     "id": 38,
@@ -491,14 +493,14 @@
   },
   {
     "id": 40,
-    "q": "Which prophet saw a valley of dry bones?",
+    "q": "In Ezekiel’s vision, what did the dry bones represent?",
     "options": [
-      "Ezekiel",
-      "Daniel",
-      "Hosea",
-      "Micah"
+      "The people of Israel",
+      "The people of Egypt",
+      "The army of Babylon",
+      "The angels of heaven"
     ],
-    "ref": "Ezekiel 37:1–10",
+    "ref": "Ezekiel 37:11",
     "difficulty": "Hard",
     "type": "choice"
   },
@@ -542,96 +544,96 @@
   },
   {
     "id": 44,
-    "q": "God sent Jonah to the city of ____.",
+    "q": "Complete the verse: Jesus ____.",
     "options": [
-      "Nineveh"
+      "wept"
     ],
-    "ref": "Jonah 1:2",
+    "ref": "John 11:35",
     "difficulty": "Medium",
     "type": "blank",
     "aliases": [
-      "Nineveh"
+      "wept"
     ]
   },
   {
     "id": 45,
-    "q": "The prophet Hosea married ____.",
+    "q": "Complete the verse: But the greatest of these is ____.",
     "options": [
-      "Gomer"
+      "love"
     ],
-    "ref": "Hosea 1:2–3",
-    "difficulty": "Hard",
+    "ref": "1 Corinthians 13:13",
+    "difficulty": "Medium",
     "type": "blank",
     "aliases": [
-      "Gomer"
+      "love"
     ]
   },
   {
     "id": 46,
-    "q": "The prophet ____ foretold a ruler from Bethlehem.",
+    "q": "Complete the verse: Pray ____.",
     "options": [
-      "Micah"
+      "continually"
     ],
-    "ref": "Micah 5:2",
-    "difficulty": "Hard",
+    "ref": "1 Thessalonians 5:17",
+    "difficulty": "Medium",
     "type": "blank",
     "aliases": [
-      "Micah"
+      "continually",
+      "without ceasing",
+      "continuously"
     ]
   },
   {
     "id": 47,
-    "q": "John the Baptist’s father was ____.",
+    "q": "Complete the verse: Come to me, all you who are weary and burdened, and I will give you ____.",
     "options": [
-      "Zechariah"
+      "rest"
     ],
-    "ref": "Luke 1:13",
-    "difficulty": "Hard",
+    "ref": "Matthew 11:28",
+    "difficulty": "Medium",
     "type": "blank",
     "aliases": [
-      "Zechariah",
-      "Zacharias",
-      "Zachariah"
+      "rest"
     ]
   },
   {
     "id": 48,
-    "q": "John the Baptist’s mother was ____.",
+    "q": "Complete the verse: Give us today our daily ____.",
     "options": [
-      "Elizabeth"
+      "bread"
     ],
-    "ref": "Luke 1:57–60",
+    "ref": "Matthew 6:11",
     "difficulty": "Medium",
     "type": "blank",
     "aliases": [
-      "Elizabeth",
-      "Elisabeth"
+      "bread"
     ]
   },
   {
     "id": 49,
-    "q": "The angel ____ visited Mary.",
+    "q": "Complete the verse: Blessed are the ____, for they will be called children of God.",
     "options": [
-      "Gabriel"
+      "peacemakers"
     ],
-    "ref": "Luke 1:26–27",
+    "ref": "Matthew 5:9",
     "difficulty": "Medium",
     "type": "blank",
     "aliases": [
-      "Gabriel"
+      "peacemakers",
+      "peace makers"
     ]
   },
   {
     "id": 50,
-    "q": "Jesus was born in ____.",
+    "q": "Complete the verse: For God so loved the ____.",
     "options": [
-      "Bethlehem"
+      "world"
     ],
-    "ref": "Matthew 2:1",
+    "ref": "John 3:16",
     "difficulty": "Easy",
     "type": "blank",
     "aliases": [
-      "Bethlehem"
+      "world"
     ]
   },
   {
@@ -660,55 +662,54 @@
   },
   {
     "id": 53,
-    "q": "The Magi brought gold, frankincense and ____.",
+    "q": "Complete the verse: Trust in the Lord with all your ____.",
     "options": [
-      "Myrrh"
+      "heart"
     ],
-    "ref": "Matthew 2:11",
+    "ref": "Proverbs 3:5",
     "difficulty": "Medium",
     "type": "blank",
     "aliases": [
-      "Myrrh"
+      "heart"
     ]
   },
   {
     "id": 54,
-    "q": "Who held Jesus at the temple and praised God?",
+    "q": "What was the name of the prophetess who spoke about Jesus at the temple?",
     "options": [
-      "Simeon",
-      "Nicodemus",
-      "Zacchaeus",
-      "Joseph of Arimathea"
+      "Anna",
+      "Elizabeth",
+      "Miriam",
+      "Deborah"
     ],
-    "ref": "Luke 2:25–28",
+    "ref": "Luke 2:36–38",
     "difficulty": "Hard",
     "type": "choice"
   },
   {
     "id": 55,
-    "q": "To which country did Joseph flee with Mary and Jesus?",
+    "q": "Who was the tetrarch of Abilene when John the Baptist began his ministry?",
     "options": [
-      "Egypt",
-      "Syria",
-      "Greece",
-      "Rome"
+      "Lysanias",
+      "Philip",
+      "Herod",
+      "Pilate"
     ],
-    "ref": "Matthew 2:13–14",
-    "difficulty": "Medium",
+    "ref": "Luke 3:1–2",
+    "difficulty": "Hard",
     "type": "choice"
   },
   {
     "id": 56,
-    "q": "Jesus was ____ years old when he visited the temple with his parents.",
+    "q": "Complete the verse: Do to others as you would have them do to ____.",
     "options": [
-      "12"
+      "you"
     ],
-    "ref": "Luke 2:42",
+    "ref": "Luke 6:31",
     "difficulty": "Medium",
     "type": "blank",
     "aliases": [
-      "12",
-      "twelve"
+      "you"
     ]
   },
   {
@@ -763,14 +764,14 @@
   },
   {
     "id": 61,
-    "q": "At whose well did Jesus speak with a Samaritan woman?",
+    "q": "In John 4, what was the name of the Samaritan town near Jacob’s well?",
     "options": [
-      "Jacob's",
-      "Abraham's",
-      "Isaac's",
-      "Joseph's"
+      "Sychar",
+      "Bethany",
+      "Cana",
+      "Nain"
     ],
-    "ref": "John 4:6–7",
+    "ref": "John 4:5–6",
     "difficulty": "Hard",
     "type": "choice"
   },
@@ -802,16 +803,15 @@
   },
   {
     "id": 64,
-    "q": "Jesus appointed ____ apostles.",
+    "q": "Complete the verse: God is ____.",
     "options": [
-      "12"
+      "love"
     ],
-    "ref": "Mark 3:14",
+    "ref": "1 John 4:8",
     "difficulty": "Easy",
     "type": "blank",
     "aliases": [
-      "12",
-      "twelve"
+      "love"
     ]
   },
   {
@@ -930,12 +930,12 @@
   },
   {
     "id": 74,
-    "q": "Which blind man is named in Mark 10?",
+    "q": "What was Bartimaeus’s father’s name?",
     "options": [
-      "Bartimaeus",
-      "Lazarus",
-      "Malchus",
-      "Simon"
+      "Timaeus",
+      "Zebedee",
+      "Jairus",
+      "Cleopas"
     ],
     "ref": "Mark 10:46",
     "difficulty": "Hard",
@@ -956,16 +956,15 @@
   },
   {
     "id": 76,
-    "q": "Peter denied Jesus ____ times.",
+    "q": "Complete the verse: We love because he first ____ us.",
     "options": [
-      "3"
+      "loved"
     ],
-    "ref": "Matthew 26:75",
+    "ref": "1 John 4:19",
     "difficulty": "Easy",
     "type": "blank",
     "aliases": [
-      "3",
-      "three"
+      "loved"
     ]
   },
   {
@@ -996,15 +995,15 @@
   },
   {
     "id": 79,
-    "q": "Who requested Jesus' body from Pilate?",
+    "q": "Whom did Paul send to Ephesus, according to 2 Timothy 4:12?",
     "options": [
-      "Joseph of Arimathea",
-      "John the Baptist",
-      "Simon of Cyrene",
-      "Thomas"
+      "Tychicus",
+      "Trophimus",
+      "Epaphroditus",
+      "Onesimus"
     ],
-    "ref": "Matthew 27:57–58",
-    "difficulty": "Medium",
+    "ref": "2 Timothy 4:12",
+    "difficulty": "Hard",
     "type": "choice"
   },
   {
@@ -1035,15 +1034,15 @@
   },
   {
     "id": 82,
-    "q": "____ was chosen to replace Judas among the apostles.",
+    "q": "Complete the verse: In the beginning God created the heavens and the ____.",
     "options": [
-      "Matthias"
+      "earth"
     ],
-    "ref": "Acts 1:26",
-    "difficulty": "Hard",
+    "ref": "Genesis 1:1",
+    "difficulty": "Medium",
     "type": "blank",
     "aliases": [
-      "Matthias"
+      "earth"
     ]
   },
   {
@@ -1113,27 +1112,27 @@
   },
   {
     "id": 88,
-    "q": "Who was the Roman centurion visited by Peter?",
+    "q": "What was the name of the location where Cornelius lived?",
     "options": [
-      "Cornelius",
-      "Julius",
-      "Felix",
-      "Festus"
+      "Caesarea",
+      "Joppa",
+      "Antioch",
+      "Philippi"
     ],
-    "ref": "Acts 10:1–5",
+    "ref": "Acts 10:1",
     "difficulty": "Hard",
     "type": "choice"
   },
   {
     "id": 89,
-    "q": "Where were disciples first called Christians?",
+    "q": "Who traveled to Antioch to seek Saul and teach the church with him?",
     "options": [
-      "Antioch",
-      "Rome",
-      "Corinth",
-      "Ephesus"
+      "Barnabas",
+      "Silas",
+      "Timothy",
+      "Apollos"
     ],
-    "ref": "Acts 11:26",
+    "ref": "Acts 11:25–26",
     "difficulty": "Hard",
     "type": "choice"
   },
@@ -1190,28 +1189,29 @@
   },
   {
     "id": 94,
-    "q": "Which is named as a fruit of the Spirit in Galatians 5?",
+    "q": "According to 1 John 4:19, why do we love?",
     "options": [
-      "Patience",
-      "Wealth",
-      "Fame",
-      "Physical strength"
+      "Because God first loved us",
+      "Because love earns salvation",
+      "Because we never face difficulties",
+      "Because love is only for friends"
     ],
-    "ref": "Galatians 5:22",
+    "ref": "1 John 4:19",
     "difficulty": "Medium",
-    "type": "choice"
+    "type": "choice",
+    "topic": "love"
   },
   {
     "id": 95,
-    "q": "In the armor of God, faith is represented by a ____.",
+    "q": "Complete the verse: The wages of sin is ____.",
     "options": [
-      "Shield"
+      "death"
     ],
-    "ref": "Ephesians 6:16",
+    "ref": "Romans 6:23",
     "difficulty": "Medium",
     "type": "blank",
     "aliases": [
-      "Shield"
+      "death"
     ]
   },
   {

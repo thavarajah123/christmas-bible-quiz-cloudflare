@@ -1,0 +1,1279 @@
+[
+  {
+    "id": 1,
+    "q": "God instructed ____ to build an ark.",
+    "options": [
+      "Noah"
+    ],
+    "ref": "Genesis 6:13–22",
+    "difficulty": "Easy",
+    "type": "blank",
+    "aliases": [
+      "Noah"
+    ]
+  },
+  {
+    "id": 2,
+    "q": "Arrange these events from earliest to latest.",
+    "options": [
+      "Creation of Adam",
+      "Noah’s flood",
+      "Abraham’s call"
+    ],
+    "ref": "Genesis 2; 6–9; 12",
+    "difficulty": "Easy",
+    "type": "order"
+  },
+  {
+    "id": 3,
+    "q": "Arrange these events from earliest to latest.",
+    "options": [
+      "Noah builds the ark",
+      "The flood begins",
+      "The rainbow covenant"
+    ],
+    "ref": "Genesis 6:13–22; 7; 9:8–17",
+    "difficulty": "Easy",
+    "type": "order"
+  },
+  {
+    "id": 4,
+    "q": "Cain killed Abel.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "ref": "Genesis 4:8",
+    "difficulty": "Easy",
+    "type": "truefalse"
+  },
+  {
+    "id": 5,
+    "q": "God gave Noah the rainbow as a sign of his covenant.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "ref": "Genesis 9:13",
+    "difficulty": "Easy",
+    "type": "truefalse"
+  },
+  {
+    "id": 6,
+    "q": "Sarah was Abraham’s wife.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "ref": "Genesis 17:15",
+    "difficulty": "Medium",
+    "type": "truefalse"
+  },
+  {
+    "id": 7,
+    "q": "Isaac married ____.",
+    "options": [
+      "Rebekah"
+    ],
+    "ref": "Genesis 24:67",
+    "difficulty": "Medium",
+    "type": "blank",
+    "aliases": [
+      "Rebekah",
+      "Rebecca"
+    ]
+  },
+  {
+    "id": 8,
+    "q": "Jacob sold his birthright to Esau.",
+    "options": [
+      "False",
+      "True"
+    ],
+    "ref": "Genesis 25:29–34",
+    "difficulty": "Medium",
+    "type": "truefalse"
+  },
+  {
+    "id": 9,
+    "q": "God gave Jacob the new name ____.",
+    "options": [
+      "Israel"
+    ],
+    "ref": "Genesis 32:28",
+    "difficulty": "Medium",
+    "type": "blank",
+    "aliases": [
+      "Israel"
+    ]
+  },
+  {
+    "id": 10,
+    "q": "I interpreted Pharaoh’s dreams about cows and grain. Who am I?",
+    "options": [
+      "Joseph",
+      "Aaron",
+      "Daniel",
+      "Moses"
+    ],
+    "ref": "Genesis 41:15–36",
+    "difficulty": "Medium",
+    "type": "character"
+  },
+  {
+    "id": 11,
+    "q": "I was found in a basket among the reeds and raised by Pharaoh’s daughter. Who am I?",
+    "options": [
+      "Moses",
+      "Samuel",
+      "David",
+      "Joshua"
+    ],
+    "ref": "Exodus 2:3–10",
+    "difficulty": "Easy",
+    "type": "character"
+  },
+  {
+    "id": 12,
+    "q": "Moses had a brother named ____.",
+    "options": [
+      "Aaron"
+    ],
+    "ref": "Exodus 4:14",
+    "difficulty": "Medium",
+    "type": "blank",
+    "aliases": [
+      "Aaron"
+    ]
+  },
+  {
+    "id": 13,
+    "q": "The Israelites received manna in the wilderness.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "ref": "Exodus 16:14–15",
+    "difficulty": "Medium",
+    "type": "truefalse"
+  },
+  {
+    "id": 14,
+    "q": "Arrange these events from earliest to latest.",
+    "options": [
+      "Israel leaves Egypt",
+      "Israel crosses the Red Sea",
+      "Moses receives the tablets"
+    ],
+    "ref": "Exodus 12; 14; 31:18",
+    "difficulty": "Medium",
+    "type": "order"
+  },
+  {
+    "id": 15,
+    "q": "Who succeeded Moses as leader?",
+    "options": [
+      "Joshua",
+      "Aaron",
+      "Gideon",
+      "Samuel"
+    ],
+    "ref": "Joshua 1:1–2",
+    "difficulty": "Medium",
+    "type": "choice"
+  },
+  {
+    "id": 16,
+    "q": "Which city's walls fell after Israel marched around them?",
+    "options": [
+      "Jericho",
+      "Bethlehem",
+      "Hebron",
+      "Nineveh"
+    ],
+    "ref": "Joshua 6:20",
+    "difficulty": "Easy",
+    "type": "choice"
+  },
+  {
+    "id": 17,
+    "q": "I hid two Israelite spies in Jericho. Who am I?",
+    "options": [
+      "Rahab",
+      "Deborah",
+      "Ruth",
+      "Esther"
+    ],
+    "ref": "Joshua 2:1–6",
+    "difficulty": "Medium",
+    "type": "character"
+  },
+  {
+    "id": 18,
+    "q": "Who led Israel with Barak?",
+    "options": [
+      "Deborah",
+      "Miriam",
+      "Hannah",
+      "Naomi"
+    ],
+    "ref": "Judges 4:4–10",
+    "difficulty": "Hard",
+    "type": "choice"
+  },
+  {
+    "id": 19,
+    "q": "Who defeated Midian with 300 men?",
+    "options": [
+      "Gideon",
+      "Samson",
+      "Jephthah",
+      "Saul"
+    ],
+    "ref": "Judges 7:7",
+    "difficulty": "Hard",
+    "type": "choice"
+  },
+  {
+    "id": 20,
+    "q": "I discovered Samson’s secret and told the Philistines. Who am I?",
+    "options": [
+      "Delilah",
+      "Ruth",
+      "Michal",
+      "Jezebel"
+    ],
+    "ref": "Judges 16:17–19",
+    "difficulty": "Medium",
+    "type": "character"
+  },
+  {
+    "id": 21,
+    "q": "Ruth’s mother-in-law was ____.",
+    "options": [
+      "Naomi"
+    ],
+    "ref": "Ruth 1:3–5",
+    "difficulty": "Medium",
+    "type": "blank",
+    "aliases": [
+      "Naomi"
+    ]
+  },
+  {
+    "id": 22,
+    "q": "Ruth married ____.",
+    "options": [
+      "Boaz"
+    ],
+    "ref": "Ruth 4:13",
+    "difficulty": "Medium",
+    "type": "blank",
+    "aliases": [
+      "Boaz"
+    ]
+  },
+  {
+    "id": 23,
+    "q": "I prayed for a son and named him Samuel. Who am I?",
+    "options": [
+      "Hannah",
+      "Elizabeth",
+      "Sarah",
+      "Deborah"
+    ],
+    "ref": "1 Samuel 1:20",
+    "difficulty": "Medium",
+    "type": "character"
+  },
+  {
+    "id": 24,
+    "q": "David was Israel’s first king.",
+    "options": [
+      "False",
+      "True"
+    ],
+    "ref": "1 Samuel 10:24; 16:13",
+    "difficulty": "Medium",
+    "type": "truefalse"
+  },
+  {
+    "id": 25,
+    "q": "I faced a giant named Goliath. Who am I?",
+    "options": [
+      "David",
+      "Jonathan",
+      "Saul",
+      "Abner"
+    ],
+    "ref": "1 Samuel 17:50",
+    "difficulty": "Easy",
+    "type": "character"
+  },
+  {
+    "id": 26,
+    "q": "David’s close friend, Saul’s son, was ____.",
+    "options": [
+      "Jonathan"
+    ],
+    "ref": "1 Samuel 18:1",
+    "difficulty": "Medium",
+    "type": "blank",
+    "aliases": [
+      "Jonathan"
+    ]
+  },
+  {
+    "id": 27,
+    "q": "Who asked God for wisdom to govern Israel?",
+    "options": [
+      "Solomon",
+      "David",
+      "Saul",
+      "Hezekiah"
+    ],
+    "ref": "1 Kings 3:9–12",
+    "difficulty": "Medium",
+    "type": "choice"
+  },
+  {
+    "id": 28,
+    "q": "Arrange these events from earliest to latest.",
+    "options": [
+      "Saul becomes king",
+      "David becomes king",
+      "Solomon builds the temple"
+    ],
+    "ref": "1 Samuel 10:24; 2 Samuel 5:3; 1 Kings 6",
+    "difficulty": "Medium",
+    "type": "order"
+  },
+  {
+    "id": 29,
+    "q": "Which prophet challenged Baal's prophets on Mount Carmel?",
+    "options": [
+      "Elijah",
+      "Elisha",
+      "Isaiah",
+      "Jeremiah"
+    ],
+    "ref": "1 Kings 18:19–39",
+    "difficulty": "Medium",
+    "type": "choice"
+  },
+  {
+    "id": 30,
+    "q": "Who succeeded Elijah as prophet?",
+    "options": [
+      "Elisha",
+      "Amos",
+      "Hosea",
+      "Nathan"
+    ],
+    "ref": "2 Kings 2:15",
+    "difficulty": "Medium",
+    "type": "choice"
+  },
+  {
+    "id": 31,
+    "q": "I was healed after washing seven times in the Jordan. Who am I?",
+    "options": [
+      "Naaman",
+      "Gehazi",
+      "Hezekiah",
+      "Uzziah"
+    ],
+    "ref": "2 Kings 5:14",
+    "difficulty": "Hard",
+    "type": "character"
+  },
+  {
+    "id": 32,
+    "q": "I led the rebuilding of Jerusalem’s walls. Who am I?",
+    "options": [
+      "Nehemiah",
+      "Ezra",
+      "Zerubbabel",
+      "Mordecai"
+    ],
+    "ref": "Nehemiah 2:17–18",
+    "difficulty": "Medium",
+    "type": "character"
+  },
+  {
+    "id": 33,
+    "q": "I became queen and pleaded for my people before the king. Who am I?",
+    "options": [
+      "Esther",
+      "Ruth",
+      "Deborah",
+      "Abigail"
+    ],
+    "ref": "Esther 7:3–4",
+    "difficulty": "Medium",
+    "type": "character"
+  },
+  {
+    "id": 34,
+    "q": "I raised Esther as my own daughter. Who am I?",
+    "options": [
+      "Mordecai",
+      "Haman",
+      "Ezra",
+      "Nehemiah"
+    ],
+    "ref": "Esther 2:7",
+    "difficulty": "Hard",
+    "type": "character"
+  },
+  {
+    "id": 35,
+    "q": "Who suffered great losses and was visited by three friends?",
+    "options": [
+      "Job",
+      "Jonah",
+      "Joseph",
+      "Jeremiah"
+    ],
+    "ref": "Job 1–2",
+    "difficulty": "Medium",
+    "type": "choice"
+  },
+  {
+    "id": 36,
+    "q": "Which psalm describes the Lord as a shepherd?",
+    "options": [
+      "Psalm 23",
+      "Psalm 1",
+      "Psalm 51",
+      "Psalm 100"
+    ],
+    "ref": "Psalm 23:1",
+    "difficulty": "Medium",
+    "type": "choice"
+  },
+  {
+    "id": 37,
+    "q": "According to Proverbs 1:7, what is the beginning of knowledge?",
+    "options": [
+      "Fear of the Lord",
+      "Great wealth",
+      "Long life",
+      "Many friends"
+    ],
+    "ref": "Proverbs 1:7",
+    "difficulty": "Medium",
+    "type": "choice"
+  },
+  {
+    "id": 38,
+    "q": "Arrange these events from earliest to latest.",
+    "options": [
+      "Isaiah sees the Lord",
+      "A seraph touches his lips",
+      "Isaiah volunteers to go"
+    ],
+    "ref": "Isaiah 6:1–8",
+    "difficulty": "Hard",
+    "type": "order"
+  },
+  {
+    "id": 39,
+    "q": "Arrange these events from earliest to latest.",
+    "options": [
+      "Jeremiah goes to the potter",
+      "The vessel becomes spoiled",
+      "The potter reshapes the clay"
+    ],
+    "ref": "Jeremiah 18:1–4",
+    "difficulty": "Hard",
+    "type": "order"
+  },
+  {
+    "id": 40,
+    "q": "Which prophet saw a valley of dry bones?",
+    "options": [
+      "Ezekiel",
+      "Daniel",
+      "Hosea",
+      "Micah"
+    ],
+    "ref": "Ezekiel 37:1–10",
+    "difficulty": "Hard",
+    "type": "choice"
+  },
+  {
+    "id": 41,
+    "q": "Who was thrown into a lions' den?",
+    "options": [
+      "Daniel",
+      "Joseph",
+      "Jeremiah",
+      "Elijah"
+    ],
+    "ref": "Daniel 6:16",
+    "difficulty": "Easy",
+    "type": "choice"
+  },
+  {
+    "id": 42,
+    "q": "Arrange these events from earliest to latest.",
+    "options": [
+      "Belshazzar holds a feast",
+      "Writing appears on the wall",
+      "Daniel interprets the writing"
+    ],
+    "ref": "Daniel 5:1–28",
+    "difficulty": "Hard",
+    "type": "order"
+  },
+  {
+    "id": 43,
+    "q": "I was swallowed by a great fish. Who am I?",
+    "options": [
+      "Jonah",
+      "Peter",
+      "Paul",
+      "Elisha"
+    ],
+    "ref": "Jonah 1:17",
+    "difficulty": "Easy",
+    "type": "character"
+  },
+  {
+    "id": 44,
+    "q": "God sent Jonah to the city of ____.",
+    "options": [
+      "Nineveh"
+    ],
+    "ref": "Jonah 1:2",
+    "difficulty": "Medium",
+    "type": "blank",
+    "aliases": [
+      "Nineveh"
+    ]
+  },
+  {
+    "id": 45,
+    "q": "The prophet Hosea married ____.",
+    "options": [
+      "Gomer"
+    ],
+    "ref": "Hosea 1:2–3",
+    "difficulty": "Hard",
+    "type": "blank",
+    "aliases": [
+      "Gomer"
+    ]
+  },
+  {
+    "id": 46,
+    "q": "The prophet ____ foretold a ruler from Bethlehem.",
+    "options": [
+      "Micah"
+    ],
+    "ref": "Micah 5:2",
+    "difficulty": "Hard",
+    "type": "blank",
+    "aliases": [
+      "Micah"
+    ]
+  },
+  {
+    "id": 47,
+    "q": "John the Baptist’s father was ____.",
+    "options": [
+      "Zechariah"
+    ],
+    "ref": "Luke 1:13",
+    "difficulty": "Hard",
+    "type": "blank",
+    "aliases": [
+      "Zechariah",
+      "Zacharias",
+      "Zachariah"
+    ]
+  },
+  {
+    "id": 48,
+    "q": "John the Baptist’s mother was ____.",
+    "options": [
+      "Elizabeth"
+    ],
+    "ref": "Luke 1:57–60",
+    "difficulty": "Medium",
+    "type": "blank",
+    "aliases": [
+      "Elizabeth",
+      "Elisabeth"
+    ]
+  },
+  {
+    "id": 49,
+    "q": "The angel ____ visited Mary.",
+    "options": [
+      "Gabriel"
+    ],
+    "ref": "Luke 1:26–27",
+    "difficulty": "Medium",
+    "type": "blank",
+    "aliases": [
+      "Gabriel"
+    ]
+  },
+  {
+    "id": 50,
+    "q": "Jesus was born in ____.",
+    "options": [
+      "Bethlehem"
+    ],
+    "ref": "Matthew 2:1",
+    "difficulty": "Easy",
+    "type": "blank",
+    "aliases": [
+      "Bethlehem"
+    ]
+  },
+  {
+    "id": 51,
+    "q": "Who was Mary's husband?",
+    "options": [
+      "Joseph",
+      "Zechariah",
+      "Simeon",
+      "John"
+    ],
+    "ref": "Matthew 1:19–20",
+    "difficulty": "Easy",
+    "type": "choice"
+  },
+  {
+    "id": 52,
+    "q": "Shepherds heard the angelic announcement of Jesus’ birth.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "ref": "Luke 2:8–12",
+    "difficulty": "Medium",
+    "type": "truefalse"
+  },
+  {
+    "id": 53,
+    "q": "The Magi brought gold, frankincense and ____.",
+    "options": [
+      "Myrrh"
+    ],
+    "ref": "Matthew 2:11",
+    "difficulty": "Medium",
+    "type": "blank",
+    "aliases": [
+      "Myrrh"
+    ]
+  },
+  {
+    "id": 54,
+    "q": "Who held Jesus at the temple and praised God?",
+    "options": [
+      "Simeon",
+      "Nicodemus",
+      "Zacchaeus",
+      "Joseph of Arimathea"
+    ],
+    "ref": "Luke 2:25–28",
+    "difficulty": "Hard",
+    "type": "choice"
+  },
+  {
+    "id": 55,
+    "q": "To which country did Joseph flee with Mary and Jesus?",
+    "options": [
+      "Egypt",
+      "Syria",
+      "Greece",
+      "Rome"
+    ],
+    "ref": "Matthew 2:13–14",
+    "difficulty": "Medium",
+    "type": "choice"
+  },
+  {
+    "id": 56,
+    "q": "Jesus was ____ years old when he visited the temple with his parents.",
+    "options": [
+      "12"
+    ],
+    "ref": "Luke 2:42",
+    "difficulty": "Medium",
+    "type": "blank",
+    "aliases": [
+      "12",
+      "twelve"
+    ]
+  },
+  {
+    "id": 57,
+    "q": "Who baptized Jesus?",
+    "options": [
+      "John the Baptist",
+      "Peter",
+      "Andrew",
+      "James"
+    ],
+    "ref": "Matthew 3:13–17",
+    "difficulty": "Easy",
+    "type": "choice"
+  },
+  {
+    "id": 58,
+    "q": "Jesus fasted for seven days in the wilderness.",
+    "options": [
+      "False",
+      "True"
+    ],
+    "ref": "Matthew 4:2",
+    "difficulty": "Medium",
+    "type": "truefalse"
+  },
+  {
+    "id": 59,
+    "q": "🍷 💧 Which village was the setting of Jesus’ first sign, turning water into wine?",
+    "options": [
+      "Cana",
+      "Bethany",
+      "Jericho",
+      "Nazareth"
+    ],
+    "ref": "John 2:1–11",
+    "difficulty": "Easy",
+    "type": "choice"
+  },
+  {
+    "id": 60,
+    "q": "I visited Jesus at night to ask about spiritual rebirth. Who am I?",
+    "options": [
+      "Nicodemus",
+      "Zacchaeus",
+      "Nathanael",
+      "Philip"
+    ],
+    "ref": "John 3:1–3",
+    "difficulty": "Medium",
+    "type": "character"
+  },
+  {
+    "id": 61,
+    "q": "At whose well did Jesus speak with a Samaritan woman?",
+    "options": [
+      "Jacob's",
+      "Abraham's",
+      "Isaac's",
+      "Joseph's"
+    ],
+    "ref": "John 4:6–7",
+    "difficulty": "Hard",
+    "type": "choice"
+  },
+  {
+    "id": 62,
+    "q": "Which disciple was Andrew's brother?",
+    "options": [
+      "Peter",
+      "John",
+      "James",
+      "Thomas"
+    ],
+    "ref": "John 1:40",
+    "difficulty": "Medium",
+    "type": "choice"
+  },
+  {
+    "id": 63,
+    "q": "Who was sitting at a tax booth when Jesus called him in Matthew 9?",
+    "options": [
+      "Matthew",
+      "Philip",
+      "Thomas",
+      "Andrew"
+    ],
+    "ref": "Matthew 9:9",
+    "difficulty": "Medium",
+    "type": "choice"
+  },
+  {
+    "id": 64,
+    "q": "Jesus appointed ____ apostles.",
+    "options": [
+      "12"
+    ],
+    "ref": "Mark 3:14",
+    "difficulty": "Easy",
+    "type": "blank",
+    "aliases": [
+      "12",
+      "twelve"
+    ]
+  },
+  {
+    "id": 65,
+    "q": "🍞 🐟 What did Jesus use to feed five thousand men?",
+    "options": [
+      "Five loaves and two fish",
+      "Seven loaves and two fish",
+      "Two loaves and five fish",
+      "Five loaves and seven fish"
+    ],
+    "ref": "Matthew 14:17–21",
+    "difficulty": "Medium",
+    "type": "choice"
+  },
+  {
+    "id": 66,
+    "q": "Which disciple walked on water toward Jesus?",
+    "options": [
+      "Peter",
+      "John",
+      "Andrew",
+      "Philip"
+    ],
+    "ref": "Matthew 14:28–29",
+    "difficulty": "Medium",
+    "type": "choice"
+  },
+  {
+    "id": 67,
+    "q": "I climbed a sycamore tree to see Jesus. Who am I?",
+    "options": [
+      "Zacchaeus",
+      "Nicodemus",
+      "Bartimaeus",
+      "Lazarus"
+    ],
+    "ref": "Luke 19:4",
+    "difficulty": "Medium",
+    "type": "character"
+  },
+  {
+    "id": 68,
+    "q": "Who was raised after four days in a tomb?",
+    "options": [
+      "Lazarus",
+      "Jairus",
+      "Stephen",
+      "Tabitha"
+    ],
+    "ref": "John 11:17–44",
+    "difficulty": "Medium",
+    "type": "choice"
+  },
+  {
+    "id": 69,
+    "q": "Who sat at Jesus' feet while Martha served?",
+    "options": [
+      "Mary",
+      "Elizabeth",
+      "Anna",
+      "Salome"
+    ],
+    "ref": "Luke 10:39–40",
+    "difficulty": "Medium",
+    "type": "choice"
+  },
+  {
+    "id": 70,
+    "q": "In Jesus' parable, who helped the wounded traveler?",
+    "options": [
+      "A Samaritan",
+      "A priest",
+      "A Levite",
+      "An innkeeper first"
+    ],
+    "ref": "Luke 10:33–34",
+    "difficulty": "Medium",
+    "type": "choice"
+  },
+  {
+    "id": 71,
+    "q": "Arrange these events from earliest to latest.",
+    "options": [
+      "A man is robbed",
+      "A Samaritan helps him",
+      "The Samaritan pays the innkeeper"
+    ],
+    "ref": "Luke 10:30–35",
+    "difficulty": "Medium",
+    "type": "order"
+  },
+  {
+    "id": 72,
+    "q": "How many sheep did the shepherd leave to seek one lost sheep?",
+    "options": [
+      "99",
+      "90",
+      "100",
+      "49"
+    ],
+    "ref": "Luke 15:4",
+    "difficulty": "Medium",
+    "type": "choice"
+  },
+  {
+    "id": 73,
+    "q": "All ten people healed of leprosy returned to thank Jesus.",
+    "options": [
+      "False",
+      "True"
+    ],
+    "ref": "Luke 17:15–18",
+    "difficulty": "Medium",
+    "type": "truefalse"
+  },
+  {
+    "id": 74,
+    "q": "Which blind man is named in Mark 10?",
+    "options": [
+      "Bartimaeus",
+      "Lazarus",
+      "Malchus",
+      "Simon"
+    ],
+    "ref": "Mark 10:46",
+    "difficulty": "Hard",
+    "type": "choice"
+  },
+  {
+    "id": 75,
+    "q": "Who betrayed Jesus?",
+    "options": [
+      "Judas Iscariot",
+      "Peter",
+      "Thomas",
+      "Philip"
+    ],
+    "ref": "Matthew 26:14–16",
+    "difficulty": "Easy",
+    "type": "choice"
+  },
+  {
+    "id": 76,
+    "q": "Peter denied Jesus ____ times.",
+    "options": [
+      "3"
+    ],
+    "ref": "Matthew 26:75",
+    "difficulty": "Easy",
+    "type": "blank",
+    "aliases": [
+      "3",
+      "three"
+    ]
+  },
+  {
+    "id": 77,
+    "q": "Who was released instead of Jesus?",
+    "options": [
+      "Barabbas",
+      "Stephen",
+      "Barnabas",
+      "Silas"
+    ],
+    "ref": "Matthew 27:26",
+    "difficulty": "Medium",
+    "type": "choice"
+  },
+  {
+    "id": 78,
+    "q": "Who was compelled to carry Jesus' cross?",
+    "options": [
+      "Simon of Cyrene",
+      "Simon Peter",
+      "Joseph of Arimathea",
+      "Nicodemus"
+    ],
+    "ref": "Matthew 27:32",
+    "difficulty": "Medium",
+    "type": "choice"
+  },
+  {
+    "id": 79,
+    "q": "Who requested Jesus' body from Pilate?",
+    "options": [
+      "Joseph of Arimathea",
+      "John the Baptist",
+      "Simon of Cyrene",
+      "Thomas"
+    ],
+    "ref": "Matthew 27:57–58",
+    "difficulty": "Medium",
+    "type": "choice"
+  },
+  {
+    "id": 80,
+    "q": "Who came to the tomb early in John 20:1?",
+    "options": [
+      "Mary Magdalene",
+      "Martha",
+      "Elizabeth",
+      "Anna"
+    ],
+    "ref": "John 20:1",
+    "difficulty": "Medium",
+    "type": "choice"
+  },
+  {
+    "id": 81,
+    "q": "Which disciple initially doubted the resurrection report?",
+    "options": [
+      "Thomas",
+      "Andrew",
+      "Philip",
+      "Matthew"
+    ],
+    "ref": "John 20:24–25",
+    "difficulty": "Easy",
+    "type": "choice"
+  },
+  {
+    "id": 82,
+    "q": "____ was chosen to replace Judas among the apostles.",
+    "options": [
+      "Matthias"
+    ],
+    "ref": "Acts 1:26",
+    "difficulty": "Hard",
+    "type": "blank",
+    "aliases": [
+      "Matthias"
+    ]
+  },
+  {
+    "id": 83,
+    "q": "On which feast did the Holy Spirit come in Acts 2?",
+    "options": [
+      "Pentecost",
+      "Passover",
+      "Purim",
+      "Tabernacles"
+    ],
+    "ref": "Acts 2:1–4",
+    "difficulty": "Medium",
+    "type": "choice"
+  },
+  {
+    "id": 84,
+    "q": "Who was stoned after speaking before the council in Acts 7?",
+    "options": [
+      "Stephen",
+      "Philip",
+      "Peter",
+      "James"
+    ],
+    "ref": "Acts 7:59–60",
+    "difficulty": "Medium",
+    "type": "choice"
+  },
+  {
+    "id": 85,
+    "q": "I explained Isaiah to an Ethiopian official. Who am I?",
+    "options": [
+      "Philip",
+      "Peter",
+      "Paul",
+      "Barnabas"
+    ],
+    "ref": "Acts 8:30–35",
+    "difficulty": "Hard",
+    "type": "character"
+  },
+  {
+    "id": 86,
+    "q": "On the road to which city did Saul encounter Jesus?",
+    "options": [
+      "Damascus",
+      "Jerusalem",
+      "Antioch",
+      "Rome"
+    ],
+    "ref": "Acts 9:3–6",
+    "difficulty": "Medium",
+    "type": "choice"
+  },
+  {
+    "id": 87,
+    "q": "Who was sent to restore Saul's sight?",
+    "options": [
+      "Ananias",
+      "Silas",
+      "Timothy",
+      "Cornelius"
+    ],
+    "ref": "Acts 9:17–18",
+    "difficulty": "Hard",
+    "type": "choice"
+  },
+  {
+    "id": 88,
+    "q": "Who was the Roman centurion visited by Peter?",
+    "options": [
+      "Cornelius",
+      "Julius",
+      "Felix",
+      "Festus"
+    ],
+    "ref": "Acts 10:1–5",
+    "difficulty": "Hard",
+    "type": "choice"
+  },
+  {
+    "id": 89,
+    "q": "Where were disciples first called Christians?",
+    "options": [
+      "Antioch",
+      "Rome",
+      "Corinth",
+      "Ephesus"
+    ],
+    "ref": "Acts 11:26",
+    "difficulty": "Hard",
+    "type": "choice"
+  },
+  {
+    "id": 90,
+    "q": "Who accompanied Paul in prison at Philippi?",
+    "options": [
+      "Silas",
+      "Peter",
+      "Mark",
+      "Luke"
+    ],
+    "ref": "Acts 16:25",
+    "difficulty": "Medium",
+    "type": "choice"
+  },
+  {
+    "id": 91,
+    "q": "I sold purple cloth and listened to Paul in Philippi. Who am I?",
+    "options": [
+      "Lydia",
+      "Priscilla",
+      "Phoebe",
+      "Tabitha"
+    ],
+    "ref": "Acts 16:14",
+    "difficulty": "Medium",
+    "type": "character"
+  },
+  {
+    "id": 92,
+    "q": "On which island was Paul shipwrecked in Acts 28?",
+    "options": [
+      "Malta",
+      "Crete",
+      "Cyprus",
+      "Patmos"
+    ],
+    "ref": "Acts 28:1",
+    "difficulty": "Medium",
+    "type": "choice"
+  },
+  {
+    "id": 93,
+    "q": "Arrange these events from earliest to latest.",
+    "options": [
+      "Birth of Jesus",
+      "Jesus is baptized",
+      "Jesus rises from the dead"
+    ],
+    "ref": "Matthew 2–3; 28",
+    "difficulty": "Easy",
+    "type": "order"
+  },
+  {
+    "id": 94,
+    "q": "Which is named as a fruit of the Spirit in Galatians 5?",
+    "options": [
+      "Patience",
+      "Wealth",
+      "Fame",
+      "Physical strength"
+    ],
+    "ref": "Galatians 5:22",
+    "difficulty": "Medium",
+    "type": "choice"
+  },
+  {
+    "id": 95,
+    "q": "In the armor of God, faith is represented by a ____.",
+    "options": [
+      "Shield"
+    ],
+    "ref": "Ephesians 6:16",
+    "difficulty": "Medium",
+    "type": "blank",
+    "aliases": [
+      "Shield"
+    ]
+  },
+  {
+    "id": 96,
+    "q": "Who was the recipient of Paul's letter concerning Onesimus?",
+    "options": [
+      "Philemon",
+      "Timothy",
+      "Titus",
+      "Silas"
+    ],
+    "ref": "Philemon 1:10–17",
+    "difficulty": "Hard",
+    "type": "choice"
+  },
+  {
+    "id": 97,
+    "q": "Arrange these events from earliest to latest.",
+    "options": [
+      "Jesus is arrested",
+      "Peter denies Jesus",
+      "Jesus is crucified"
+    ],
+    "ref": "Matthew 26:47–75; 27:35",
+    "difficulty": "Medium",
+    "type": "order"
+  },
+  {
+    "id": 98,
+    "q": "According to James 1:19, what should everyone be quick to do?",
+    "options": [
+      "Listen",
+      "Speak",
+      "Judge",
+      "Become angry"
+    ],
+    "ref": "James 1:19",
+    "difficulty": "Medium",
+    "type": "choice"
+  },
+  {
+    "id": 99,
+    "q": "On which island was John when he received the Revelation?",
+    "options": [
+      "Patmos",
+      "Malta",
+      "Cyprus",
+      "Crete"
+    ],
+    "ref": "Revelation 1:9",
+    "difficulty": "Medium",
+    "type": "choice"
+  },
+  {
+    "id": 100,
+    "q": "Revelation addresses twelve churches in its opening chapters.",
+    "options": [
+      "False",
+      "True"
+    ],
+    "ref": "Revelation 1:4, 2–3",
+    "difficulty": "Easy",
+    "type": "truefalse"
+  }
+]

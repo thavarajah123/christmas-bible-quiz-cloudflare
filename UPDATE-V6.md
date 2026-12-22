@@ -1,0 +1,11 @@
+# Christmas Bible Quiz V6 Final – Cloudflare update
+
+1. Download and extract this ZIP.
+2. In the existing GitHub repository, upload/replace the files under `src/` and `public/` in their matching directories. `src/bank-v5.json` is a new file and is required.
+3. Keep the existing wrangler configuration, package.json, and Cloudflare ADMIN_PASSWORD. Do not upload the ZIP itself to the repository. Commit the files. The existing Cloudflare Git integration will deploy the update.
+4. Once deployment is Ready, open the existing host page. Export the old scores if needed, then Reset all scores and open the waiting lobby. Refresh any old player tabs. Players see rotating encouraging NIV verse excerpts while waiting. Click Start game when everyone is ready.
+5. No host action is needed after Start. Players have 30 seconds for each of 20 main questions (7 easy, 13 medium). The 380-point scoring is unchanged. The same questions are used for every player, shuffled within each round.
+6. Players see their individual score immediately. When all players have finished or timed out, a unique highest scorer wins immediately, even if other players are tied. Only players tied for the highest main-round score qualify for five hard championship questions with 30 seconds each. If more than three players share first place, the three fastest main-round players qualify. A single player skips the championship. Championship starts from zero, and the winner is selected by championship score, then championship time, then main-round performance. Exact ties use a stable alphabetical fallback.
+7. All player screens automatically show final ranking when the main round ends with a clear winner, or when the championship ends. Early stop is for emergencies only.
+8. Verse blanks accept capitalization/whitespace differences, configured aliases, and conservative single-letter errors in longer words or adjacent transpositions. Very short words require exact spelling (except eligible transpositions). Approximate matching can sometimes accept a different but similarly spelled word.
+9. Optional: run `node test.mjs` from the extracted folder to exercise the game with mocked Durable Object storage. This is not a live Cloudflare deployment test.
