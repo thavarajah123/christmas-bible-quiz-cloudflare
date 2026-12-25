@@ -1,0 +1,678 @@
+[
+  {
+    "name": "Noah",
+    "level": "easy",
+    "ref": "Genesis 6–9",
+    "clues": [
+      "I lived in a world filled with corruption.",
+      "I was called righteous among the people of my time.",
+      "My sons were Shem, Ham and Japheth.",
+      "I gathered animals as God instructed.",
+      "I built an ark before the flood."
+    ],
+    "aliases": []
+  },
+  {
+    "name": "Abraham",
+    "level": "easy",
+    "ref": "Genesis 12; 17; 22",
+    "clues": [
+      "I left my homeland without knowing my final destination.",
+      "God promised many descendants to me.",
+      "My wife was Sarah.",
+      "I was asked to offer my beloved son.",
+      "Isaac was my son."
+    ],
+    "aliases": []
+  },
+  {
+    "name": "Sarah",
+    "level": "easy",
+    "ref": "Genesis 17–21",
+    "clues": [
+      "I traveled with my husband to a new land.",
+      "I received a promise that seemed impossible.",
+      "I laughed when I heard I would have a child.",
+      "My husband was Abraham.",
+      "I gave birth to Isaac in my old age."
+    ],
+    "aliases": []
+  },
+  {
+    "name": "Isaac",
+    "level": "easy",
+    "ref": "Genesis 22; 24; 26",
+    "clues": [
+      "I inherited a promise given to my father.",
+      "My servants dug wells in the land.",
+      "A servant found a wife for me.",
+      "My wife was Rebekah.",
+      "Abraham was my father."
+    ],
+    "aliases": []
+  },
+  {
+    "name": "Jacob",
+    "level": "easy",
+    "ref": "Genesis 27–35",
+    "clues": [
+      "I worked many years for my uncle.",
+      "I dreamed of a stairway reaching heaven.",
+      "I wrestled through the night.",
+      "God gave me the name Israel.",
+      "Esau was my twin brother."
+    ],
+    "aliases": []
+  },
+  {
+    "name": "Joseph",
+    "level": "easy",
+    "ref": "Genesis 37; 39–45",
+    "clues": [
+      "I spent years away from my family.",
+      "I interpreted dreams in prison.",
+      "I became a ruler in Egypt.",
+      "My brothers sold me into slavery.",
+      "My father gave me a special robe."
+    ],
+    "aliases": []
+  },
+  {
+    "name": "Moses",
+    "level": "easy",
+    "ref": "Exodus 2–14",
+    "clues": [
+      "I grew up in a royal household.",
+      "God spoke to me from a burning bush.",
+      "I confronted a ruler with my brother's help.",
+      "I led people out of slavery.",
+      "God used me to lead Israel through the Red Sea."
+    ],
+    "aliases": []
+  },
+  {
+    "name": "Aaron",
+    "level": "easy",
+    "ref": "Exodus 4; 28",
+    "clues": [
+      "I was appointed to speak on behalf of another.",
+      "My staff was involved in signs before Pharaoh.",
+      "My descendants served as priests.",
+      "I became Israel's first high priest.",
+      "Moses was my brother."
+    ],
+    "aliases": []
+  },
+  {
+    "name": "Joshua",
+    "level": "easy",
+    "ref": "Joshua 1–6",
+    "clues": [
+      "I was one of twelve who explored a land.",
+      "I and another spy trusted God's promise.",
+      "I succeeded a leader who died before entering the land.",
+      "I led Israel across the Jordan.",
+      "Jericho fell under my leadership."
+    ],
+    "aliases": []
+  },
+  {
+    "name": "Rahab",
+    "level": "easy",
+    "ref": "Joshua 2; 6",
+    "clues": [
+      "I lived in a city facing judgment.",
+      "I made an agreement to protect my household.",
+      "A scarlet cord marked my window.",
+      "I hid two spies.",
+      "I lived in Jericho when its walls fell."
+    ],
+    "aliases": [
+      "Rachab"
+    ]
+  },
+  {
+    "name": "Samson",
+    "level": "easy",
+    "ref": "Judges 13–16",
+    "clues": [
+      "My birth was announced before I was born.",
+      "I was set apart as a Nazirite.",
+      "I sometimes fought the Philistines alone.",
+      "Delilah learned my secret.",
+      "My hair was cut and I lost my great strength."
+    ],
+    "aliases": []
+  },
+  {
+    "name": "Ruth",
+    "level": "easy",
+    "ref": "Ruth 1–4",
+    "clues": [
+      "I left my homeland after losing my husband.",
+      "I gathered grain in a field.",
+      "I remained faithful to my mother-in-law.",
+      "I married Boaz.",
+      "Naomi was my mother-in-law."
+    ],
+    "aliases": []
+  },
+  {
+    "name": "Samuel",
+    "level": "easy",
+    "ref": "1 Samuel 1–16",
+    "clues": [
+      "My mother prayed for a child.",
+      "I served God under a priest.",
+      "I heard God calling me at night.",
+      "I anointed Saul as king.",
+      "I also anointed David."
+    ],
+    "aliases": []
+  },
+  {
+    "name": "David",
+    "level": "easy",
+    "ref": "1 Samuel 16–17; 2 Samuel 5",
+    "clues": [
+      "I was the youngest of my father's sons.",
+      "I played music for a troubled king.",
+      "I was a shepherd before becoming a leader.",
+      "I defeated a Philistine champion with a sling.",
+      "I became Israel's king after Saul."
+    ],
+    "aliases": []
+  },
+  {
+    "name": "Solomon",
+    "level": "easy",
+    "ref": "1 Kings 3; 6; 10",
+    "clues": [
+      "A queen visited me to test my wisdom.",
+      "I asked God for discernment.",
+      "I judged between two women claiming one baby.",
+      "I built the temple in Jerusalem.",
+      "David was my father."
+    ],
+    "aliases": []
+  },
+  {
+    "name": "Elijah",
+    "level": "easy",
+    "ref": "1 Kings 17–19; 2 Kings 2",
+    "clues": [
+      "I was fed beside a brook.",
+      "I helped a widow during a famine.",
+      "I challenged prophets on Mount Carmel.",
+      "I was taken up in a whirlwind.",
+      "Elisha followed me as prophet."
+    ],
+    "aliases": [
+      "Elias"
+    ]
+  },
+  {
+    "name": "Esther",
+    "level": "easy",
+    "ref": "Esther 2–8",
+    "clues": [
+      "I grew up under a relative's care.",
+      "I kept my identity secret for a time.",
+      "I risked approaching a king.",
+      "I helped save my people from Haman's plot.",
+      "I was a Jewish queen in Persia."
+    ],
+    "aliases": []
+  },
+  {
+    "name": "Daniel",
+    "level": "easy",
+    "ref": "Daniel 1–6",
+    "clues": [
+      "I was taken to a foreign empire as a young man.",
+      "I refused royal food at first.",
+      "I interpreted a king's mysterious dream.",
+      "I kept praying despite a new law.",
+      "I survived a night in a lions' den."
+    ],
+    "aliases": []
+  },
+  {
+    "name": "Jonah",
+    "level": "easy",
+    "ref": "Jonah 1–4",
+    "clues": [
+      "I tried to escape a mission God gave me.",
+      "A storm threatened my ship.",
+      "I was thrown into the sea.",
+      "I prayed from inside a great fish.",
+      "I preached in Nineveh."
+    ],
+    "aliases": []
+  },
+  {
+    "name": "Mary",
+    "level": "easy",
+    "ref": "Luke 1–2",
+    "clues": [
+      "An angel greeted me as highly favored.",
+      "I visited my relative Elizabeth.",
+      "I praised God with a song.",
+      "I traveled to Bethlehem with Joseph.",
+      "I gave birth to Jesus."
+    ],
+    "aliases": [
+      "Mary mother of Jesus",
+      "Virgin Mary"
+    ]
+  },
+  {
+    "name": "Joseph of Nazareth",
+    "level": "easy",
+    "ref": "Matthew 1–2",
+    "clues": [
+      "I received guidance through dreams.",
+      "I was a descendant of David.",
+      "I took my family to Egypt for safety.",
+      "I was engaged to Mary.",
+      "I raised Jesus as his earthly father."
+    ],
+    "aliases": [
+      "Joseph",
+      "Joseph of Bethlehem"
+    ]
+  },
+  {
+    "name": "John the Baptist",
+    "level": "easy",
+    "ref": "Luke 1; Matthew 3",
+    "clues": [
+      "My father was a priest.",
+      "I preached in the wilderness.",
+      "My clothes were made of camel's hair.",
+      "I prepared the way for the Lord.",
+      "I baptized Jesus."
+    ],
+    "aliases": [
+      "John",
+      "John Baptist"
+    ]
+  },
+  {
+    "name": "Peter",
+    "level": "easy",
+    "ref": "Matthew 14; 16; 26",
+    "clues": [
+      "My brother introduced me to Jesus.",
+      "I worked as a fisherman.",
+      "I stepped out of a boat onto the water.",
+      "I denied Jesus three times.",
+      "Jesus called me a rock."
+    ],
+    "aliases": [
+      "Simon Peter",
+      "Simon",
+      "Cephas"
+    ]
+  },
+  {
+    "name": "Andrew",
+    "level": "easy",
+    "ref": "John 1:35–42; 6:8–9",
+    "clues": [
+      "I first followed John the Baptist.",
+      "I brought someone close to me to meet Jesus.",
+      "I told Jesus about a boy with bread and fish.",
+      "I was one of the twelve disciples.",
+      "Peter was my brother."
+    ],
+    "aliases": []
+  },
+  {
+    "name": "Paul",
+    "level": "easy",
+    "ref": "Acts 9; 16; 28",
+    "clues": [
+      "I once opposed followers of Jesus.",
+      "I was a Roman citizen.",
+      "I encountered Jesus on a road to Damascus.",
+      "I traveled and wrote letters to churches.",
+      "I was also known as Saul."
+    ],
+    "aliases": [
+      "Saul",
+      "Apostle Paul"
+    ]
+  },
+  {
+    "name": "Thomas",
+    "level": "easy",
+    "ref": "John 11:16; 14:5; 20:24–29",
+    "clues": [
+      "I was called Didymus.",
+      "I asked Jesus how we could know the way.",
+      "I was absent when others first saw the risen Jesus.",
+      "I wanted evidence of his wounds.",
+      "I am often remembered for doubting the resurrection."
+    ],
+    "aliases": [
+      "Didymus"
+    ]
+  },
+  {
+    "name": "Martha",
+    "level": "easy",
+    "ref": "Luke 10:38–42; John 11",
+    "clues": [
+      "I welcomed Jesus into my home.",
+      "I became distracted by preparations.",
+      "I spoke with Jesus before he raised my brother.",
+      "My sister sat at Jesus' feet.",
+      "Mary and Lazarus were my siblings."
+    ],
+    "aliases": []
+  },
+  {
+    "name": "Lazarus",
+    "level": "easy",
+    "ref": "John 11–12",
+    "clues": [
+      "I lived in Bethany.",
+      "Jesus loved my family.",
+      "My sisters sent word that I was sick.",
+      "I was in a tomb for four days.",
+      "Jesus called me out of the tomb."
+    ],
+    "aliases": []
+  },
+  {
+    "name": "Zacchaeus",
+    "level": "easy",
+    "ref": "Luke 19:1–10",
+    "clues": [
+      "I was wealthy but unpopular.",
+      "I promised to repay those I had cheated.",
+      "Jesus visited my home.",
+      "I was too short to see over a crowd.",
+      "I climbed a sycamore tree to see Jesus."
+    ],
+    "aliases": []
+  },
+  {
+    "name": "Judas Iscariot",
+    "level": "easy",
+    "ref": "Matthew 26–27; John 12:4–6",
+    "clues": [
+      "I handled the money bag for a group.",
+      "I was among the twelve disciples.",
+      "I agreed to hand Jesus over.",
+      "I received thirty pieces of silver.",
+      "I betrayed Jesus with a kiss."
+    ],
+    "aliases": [
+      "Judas"
+    ]
+  },
+  {
+    "name": "Deborah",
+    "level": "hard",
+    "ref": "Judges 4–5",
+    "clues": [
+      "I spoke God's message to Israel.",
+      "I sat beneath a palm tree to settle disputes.",
+      "I went to battle alongside a commander.",
+      "I sang a victory song with Barak.",
+      "I was a woman who served as judge of Israel."
+    ],
+    "aliases": []
+  },
+  {
+    "name": "Gideon",
+    "level": "hard",
+    "ref": "Judges 6–8",
+    "clues": [
+      "I was threshing wheat in a winepress.",
+      "I asked God for signs involving a fleece.",
+      "God reduced my army before battle.",
+      "My soldiers used trumpets and jars.",
+      "I defeated Midian with three hundred men."
+    ],
+    "aliases": []
+  },
+  {
+    "name": "Barak",
+    "level": "hard",
+    "ref": "Judges 4–5",
+    "clues": [
+      "I gathered men from Naphtali and Zebulun.",
+      "I was called to Mount Tabor.",
+      "I wanted a prophetess to accompany me.",
+      "I joined in a victory song.",
+      "Deborah led alongside me against Sisera."
+    ],
+    "aliases": []
+  },
+  {
+    "name": "Jael",
+    "level": "hard",
+    "ref": "Judges 4:17–22",
+    "clues": [
+      "My household had a peaceful relationship with a king.",
+      "A fleeing commander came to my tent.",
+      "I offered him milk.",
+      "I covered him as he rested.",
+      "I defeated Sisera."
+    ],
+    "aliases": []
+  },
+  {
+    "name": "Boaz",
+    "level": "hard",
+    "ref": "Ruth 2–4",
+    "clues": [
+      "I owned fields near Bethlehem.",
+      "I treated a foreign woman kindly.",
+      "I was related to her late husband's family.",
+      "I acted as a guardian-redeemer.",
+      "I married Ruth."
+    ],
+    "aliases": []
+  },
+  {
+    "name": "Hannah",
+    "level": "hard",
+    "ref": "1 Samuel 1–2",
+    "clues": [
+      "I was deeply distressed at a place of worship.",
+      "A priest initially misunderstood my prayer.",
+      "I made a vow to God.",
+      "I later dedicated my son to the Lord.",
+      "My son was Samuel."
+    ],
+    "aliases": []
+  },
+  {
+    "name": "Jonathan",
+    "level": "hard",
+    "ref": "1 Samuel 14; 18–20",
+    "clues": [
+      "I attacked a Philistine outpost with my armor-bearer.",
+      "I made a covenant of friendship.",
+      "I warned my friend about my father's anger.",
+      "I gave my robe and weapons to my friend.",
+      "I was Saul's son and David's friend."
+    ],
+    "aliases": []
+  },
+  {
+    "name": "Mordecai",
+    "level": "hard",
+    "ref": "Esther 2–8",
+    "clues": [
+      "I discovered a plot against a king.",
+      "My refusal to bow angered a powerful official.",
+      "I urged a relative to speak up for her people.",
+      "I was honored by the Persian king.",
+      "I raised Esther."
+    ],
+    "aliases": []
+  },
+  {
+    "name": "Nehemiah",
+    "level": "hard",
+    "ref": "Nehemiah 1–6",
+    "clues": [
+      "I served a Persian king.",
+      "I prayed after hearing troubling news from Jerusalem.",
+      "I faced opposition during a building project.",
+      "I organized people to work while guarding themselves.",
+      "I led the rebuilding of Jerusalem's walls."
+    ],
+    "aliases": []
+  },
+  {
+    "name": "Ezra",
+    "level": "hard",
+    "ref": "Ezra 7–10; Nehemiah 8",
+    "clues": [
+      "I was a teacher skilled in the Law.",
+      "I traveled from Babylon with a group.",
+      "A Persian king supported my mission.",
+      "I devoted myself to studying and teaching God's Law.",
+      "I read the Book of the Law to the people in Jerusalem."
+    ],
+    "aliases": []
+  },
+  {
+    "name": "Melchizedek",
+    "level": "hard",
+    "ref": "Genesis 14:18–20; Hebrews 7",
+    "clues": [
+      "I appeared after a battle between kings.",
+      "I brought out bread and wine.",
+      "I blessed Abram.",
+      "Abram gave me a tenth of everything.",
+      "I was king of Salem and priest of God Most High."
+    ],
+    "aliases": []
+  },
+  {
+    "name": "Jethro",
+    "level": "hard",
+    "ref": "Exodus 3; 18",
+    "clues": [
+      "I lived in Midian.",
+      "I was a priest.",
+      "I advised a leader to delegate his work.",
+      "My daughter was Zipporah.",
+      "I was Moses' father-in-law."
+    ],
+    "aliases": []
+  },
+  {
+    "name": "Caleb",
+    "level": "hard",
+    "ref": "Numbers 13–14; Joshua 14",
+    "clues": [
+      "I came from the tribe of Judah.",
+      "I had a different spirit from most of my companions.",
+      "I explored Canaan with eleven others.",
+      "I later asked for the hill country of Hebron.",
+      "Joshua and I trusted God when the other spies discouraged Israel."
+    ],
+    "aliases": []
+  },
+  {
+    "name": "Elisha",
+    "level": "hard",
+    "ref": "2 Kings 2–6",
+    "clues": [
+      "I asked for a double portion of another's spirit.",
+      "I used salt to heal water.",
+      "I helped a widow by multiplying oil.",
+      "I told Naaman to wash in the Jordan.",
+      "I succeeded Elijah."
+    ],
+    "aliases": [
+      "Eliseus"
+    ]
+  },
+  {
+    "name": "Naaman",
+    "level": "hard",
+    "ref": "2 Kings 5",
+    "clues": [
+      "I was respected by a foreign king.",
+      "A young Israelite servant girl spoke about a prophet.",
+      "I initially resisted a simple instruction.",
+      "I washed seven times in the Jordan.",
+      "I was a Syrian commander healed of leprosy."
+    ],
+    "aliases": []
+  },
+  {
+    "name": "Barnabas",
+    "level": "hard",
+    "ref": "Acts 4:36–37; 9:27; 13–15",
+    "clues": [
+      "I was a Levite from Cyprus.",
+      "I sold a field and gave the proceeds.",
+      "I helped introduce a former persecutor to the apostles.",
+      "My name means son of encouragement.",
+      "I traveled with Paul on a missionary journey."
+    ],
+    "aliases": []
+  },
+  {
+    "name": "Silas",
+    "level": "hard",
+    "ref": "Acts 15–16",
+    "clues": [
+      "I was a leader among the believers in Jerusalem.",
+      "I carried a letter to Antioch.",
+      "I traveled with Paul after a disagreement.",
+      "We sang hymns at midnight in prison.",
+      "An earthquake opened our prison doors in Philippi."
+    ],
+    "aliases": []
+  },
+  {
+    "name": "Lydia",
+    "level": "hard",
+    "ref": "Acts 16:14–15",
+    "clues": [
+      "I came from Thyatira.",
+      "I listened to a message beside a river.",
+      "The Lord opened my heart.",
+      "My household was baptized.",
+      "I was a dealer in purple cloth."
+    ],
+    "aliases": []
+  },
+  {
+    "name": "Priscilla",
+    "level": "hard",
+    "ref": "Acts 18; Romans 16:3",
+    "clues": [
+      "I lived and worked in Corinth.",
+      "I shared a trade with Paul.",
+      "I traveled with my husband.",
+      "Together we explained the way of God more accurately to Apollos.",
+      "Aquila was my husband."
+    ],
+    "aliases": []
+  },
+  {
+    "name": "Timothy",
+    "level": "hard",
+    "ref": "Acts 16:1–3; 2 Timothy 1:5",
+    "clues": [
+      "My mother believed in Jesus.",
+      "My father was Greek.",
+      "My grandmother was named Lois.",
+      "Paul treated me like a son in the faith.",
+      "Two New Testament letters are addressed to me."
+    ],
+    "aliases": []
+  }
+]

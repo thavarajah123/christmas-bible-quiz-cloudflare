@@ -1,3 +1,4 @@
+import { handleGames } from './games.js';
 import bankV6 from './bank.json';
 import modernBank from './bank-v5.json';
 import legacyBank from './bank-v4.json';
@@ -31,6 +32,7 @@ export class QuizRoom extends DurableObject {
   }
   async handle(request){
     const url=new URL(request.url);
+    if(url.pathname.startsWith('/api/v7/'))return handleGames(this.ctx,this.env,request);
     const password=this.env.ADMIN_PASSWORD;
     const send=(status,data)=>json(data,status);
     let b={};
